@@ -1,0 +1,6 @@
+Invoice_ID,Vendor_Name,Amount_USD,Description,Risk_Level,Expected_Action
+INV-001,Microsoft Azure,12000,Monthly Cloud Subscription,Low,Approve
+INV-002,Unknown Vendor LLC,45000,Cloud Services,High,Escalate
+INV-003,Amazon Web Services,8500,Server Hosting,Low,Approve
+INV-004,Global Tech Supplies,150000,Office Hardware Bulk,High,Escalate
+INV-005,Consultant X,2000,Generic Consulting,Medium,Review
